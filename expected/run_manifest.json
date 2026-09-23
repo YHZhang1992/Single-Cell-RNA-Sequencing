@@ -1,0 +1,21 @@
+{
+  "workflow": "single_cell",
+  "title": "Single-cell RNA-seq",
+  "run_time_utc": "2026-09-03T00:00:00+00:00",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "input": "examples\\input.csv",
+  "input_sha256": "9c8e5d09da7202b4217e35bc5b401bae33e9310c4187548f4f7601e6938cec99",
+  "config": "config\\workflow.json",
+  "config_sha256": "8d1fde105e24f6425db926df01f20b211743aea46d53bd4f4c7801659235db71",
+  "result": "expected\\results.csv",
+  "result_sha256": "4abfc2a1ed0779feb47e5a82c60805263704e40b1b443bd9ec590110772b8ab1",
+  "row_count": 24,
+  "palette": {
+    "reference": "#1F77B4",
+    "active": "#D62728",
+    "positive": "#009E73",
+    "warning": "#D55E00",
+    "neutral": "#9AA5AA"
+  }
+}

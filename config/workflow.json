@@ -1,0 +1,7 @@
+{
+  "profile": "single_cell",
+  "title": "Single-cell RNA-seq",
+  "reference": "Control",
+  "active": "Treatment",
+  "seed": 20260903
+}
